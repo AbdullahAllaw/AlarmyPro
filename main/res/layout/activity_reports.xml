@@ -1,0 +1,29 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:padding="16dp">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:text="@string/report_urgent_notes" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etFromDate"
+            android:autofillHints=""
+            android:hint="من تاريخ YYYY-MM-DD" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="datetime"
+            tools:ignore="HardcodedText,TextFields" />
+
+        <EditText
+            android:id="@+id/etToDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:autofillHints=""
+            android:hint="إلى تاريخ YYYY-MM-DD"
+            android:inputType="datetime"
+            tools:ignore="HardcodedText,TextFields" />
+        <Button android:id="@+id/btnRunUrgent" android:text="عرض المهمات العاجلة" android:layout_width="match_parent" android:layout_height="wrap_content"
+            tools:ignore="HardcodedText" />
+        <TextView android:id="@+id/tvUrgentResult" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="8dp"/>
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/white" android:layout_marginTop="16dp"/>
+        <TextView android:text="@string/report_completed_tasks" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp"/>
+        <Button android:id="@+id/btnRunCompleted" android:text="عرض المهام المنجزة" android:layout_width="match_parent" android:layout_height="wrap_content"
+            tools:ignore="HardcodedText" />
+        <TextView android:id="@+id/tvCompletedResult" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="8dp"/>
+    </LinearLayout>
+</ScrollView>

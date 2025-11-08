@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">AlarmY Pro</string>
+    <string name="tasks">المهام</string>
+    <string name="notes">الملاحظات</string>
+    <string name="add">إضافة</string>
+    <string name="edit">تعديل</string>
+    <string name="delete">حذف</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="title">العنوان</string>
+    <string name="description">الوصف</string>
+    <string name="priority">الأولوية</string>
+    <string name="due_date">تاريخ الاستحقاق</string>
+    <string name="is_done">منجز؟</string>
+    <string name="note_text">نص الملاحظة</string>
+    <string name="tag">الوسم </string>
+    <string name="settings">التخصيص اللوني</string>
+    <string name="sound">صوت الأزرار</string>
+    <string name="theme">المظهر</string>
+    <string name="theme_blue">أزرق</string>
+    <string name="theme_green">أخضر</string>
+    <string name="theme_dark">داكن</string>
+    <string name="reports">التقارير</string>
+    <string name="report_urgent_notes">مهمات مستعجلة ضمن تاريخ</string>
+    <string name="report_completed_tasks">المهام المنجزة</string>
+    <string name="search">بحث…</string>
+
+</resources>

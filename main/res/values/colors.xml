@@ -1,0 +1,14 @@
+<resources>
+    <color name="bluePrimary">#2962FF</color>
+    <color name="bluePrimaryDark">#0039CB</color>
+    <color name="blueAccent">#448AFF</color>
+    <color name="greenPrimary">#2E7D32</color>
+    <color name="greenPrimaryDark">#005005</color>
+    <color name="greenAccent">#69F0AE</color>
+    <color name="darkPrimary">#121212</color>
+    <color name="darkPrimaryDark">#000000</color>
+    <color name="darkAccent">#BB86FC</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="grey">#888888</color>
+</resources>

@@ -1,0 +1,18 @@
+[
+  {
+    "table": "Notes",
+    "rows": 1
+  },
+  {
+    "table": "Reminders",
+    "rows": 6
+  },
+  {
+    "table": "Tasks",
+    "rows": 1
+  },
+  {
+    "table": "android_metadata",
+    "rows": 1
+  }
+]

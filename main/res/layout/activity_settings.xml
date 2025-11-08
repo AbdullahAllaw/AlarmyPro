@@ -1,0 +1,13 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"><LinearLayout
+    android:orientation="vertical" android:padding="16dp" android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:text="@string/theme" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <RadioGroup android:id="@+id/rgTheme" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <RadioButton android:id="@+id/rbBlue" android:text="@string/theme_blue" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <RadioButton android:id="@+id/rbGreen" android:text="@string/theme_green" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <RadioButton android:id="@+id/rbDark" android:text="@string/theme_dark" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </RadioGroup>
+    <CheckBox android:id="@+id/cbSound" android:text="@string/sound" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnSave" android:text="@string/save" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+</LinearLayout></ScrollView>
